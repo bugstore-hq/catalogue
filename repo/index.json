@@ -1,0 +1,185 @@
+{
+  "format": 1,
+  "name": "Bugstore",
+  "description": "The app catalogue for Bug.",
+  "updated": 1797800959660,
+  "apps": [
+    {
+      "id": "com.localml.explore",
+      "name": "Explore",
+      "summary": "Offline nature and landmark guide that says how sure it is and keeps a list of what you found.",
+      "author": "LocalML",
+      "icon": {
+        "symbol": "leaf",
+        "color": "#F5C451"
+      },
+      "category": "Nature",
+      "signer": "MCowBQYDK2VwAyEAF8c239THu9RbL8yaYf+tigAbDqbd7bO6q2LuV2bYxPA=",
+      "versions": [
+        {
+          "version": "1.1.5",
+          "sdkVersion": "0.1.0",
+          "file": "packages/com.localml.explore-1.1.5.bug",
+          "size": 3002,
+          "sha256": "5562bb81317668c51d1dcd919040215c3b2434d5e78a9c0999ea550c7c8500f6",
+          "permissions": [
+            "camera.capture",
+            "ai.vision",
+            "audio.speak",
+            "storage.private"
+          ],
+          "requirements": {
+            "capabilities": [
+              "camera.capture"
+            ],
+            "ai": [
+              "vision.analyze"
+            ]
+          },
+          "added": 1797800959660,
+          "changes": "Published through the Bugstore organisation. No change to how Explore works."
+        },
+        {
+          "version": "1.1.4",
+          "sdkVersion": "0.1.0",
+          "file": "packages/com.localml.explore-1.1.4.bug",
+          "size": 2996,
+          "sha256": "2cd146c963ce83c487c1ca71a1847a3959e9c26b6e60904a2382790870af6de0",
+          "permissions": [
+            "camera.capture",
+            "ai.vision",
+            "audio.speak",
+            "storage.private"
+          ],
+          "requirements": {
+            "capabilities": [
+              "camera.capture"
+            ],
+            "ai": [
+              "vision.analyze"
+            ]
+          },
+          "added": 1797800588835,
+          "changes": "Answers in two short sentences, and the first answer after opening is faster."
+        }
+      ]
+    },
+    {
+      "id": "com.example.hello-bug",
+      "name": "Hello Bug",
+      "summary": "Describes what the camera sees when you press the button.",
+      "author": "You",
+      "icon": {
+        "symbol": "spark",
+        "color": "#C6F36B"
+      },
+      "category": "Examples",
+      "signer": "MCowBQYDK2VwAyEAF8c239THu9RbL8yaYf+tigAbDqbd7bO6q2LuV2bYxPA=",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "sdkVersion": "0.1.0",
+          "file": "packages/com.example.hello-bug-0.1.0.bug",
+          "size": 1712,
+          "sha256": "52f17465caeda66be8b21b17e76c0c8d29da9990c5a4148f4319d6d2c83d65cf",
+          "permissions": [
+            "camera.capture",
+            "ai.vision",
+            "audio.speak"
+          ],
+          "requirements": {
+            "capabilities": [
+              "camera.capture"
+            ],
+            "ai": [
+              "vision.analyze"
+            ]
+          },
+          "added": 1797800588836,
+          "changes": "First release."
+        }
+      ]
+    },
+    {
+      "id": "com.localml.look",
+      "name": "Look",
+      "summary": "Describes what is in front of you, reads text aloud and answers questions about a scene.",
+      "author": "LocalML",
+      "icon": {
+        "symbol": "eye",
+        "color": "#C6F36B"
+      },
+      "category": "Vision",
+      "signer": "MCowBQYDK2VwAyEAF8c239THu9RbL8yaYf+tigAbDqbd7bO6q2LuV2bYxPA=",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "sdkVersion": "0.1.0",
+          "file": "packages/com.localml.look-1.1.0.bug",
+          "size": 2854,
+          "sha256": "7575ecebdf40913299b855578d8b2c8247bee7b9aed91fa31a0ce308eb6c8fa9",
+          "permissions": [
+            "camera.capture",
+            "microphone.record",
+            "ai.vision",
+            "ai.speech",
+            "audio.speak"
+          ],
+          "requirements": {
+            "capabilities": [
+              "camera.capture",
+              "speaker"
+            ],
+            "ai": [
+              "vision.analyze",
+              "vision.ocr"
+            ]
+          },
+          "added": 1797800588826,
+          "changes": "Faster first answer."
+        }
+      ]
+    },
+    {
+      "id": "com.localml.translate",
+      "name": "Translate",
+      "summary": "Translates text you point at and short phrases you say, entirely offline.",
+      "author": "LocalML",
+      "icon": {
+        "symbol": "translate",
+        "color": "#7FE0C8"
+      },
+      "category": "Language",
+      "signer": "MCowBQYDK2VwAyEAF8c239THu9RbL8yaYf+tigAbDqbd7bO6q2LuV2bYxPA=",
+      "versions": [
+        {
+          "version": "1.1.1",
+          "sdkVersion": "0.1.0",
+          "file": "packages/com.localml.translate-1.1.1.bug",
+          "size": 2759,
+          "sha256": "7fcd9eb38ba85b9cf4eeab419cbf51b33824e19f8d26647d807724f2e96f5693",
+          "permissions": [
+            "camera.capture",
+            "microphone.record",
+            "ai.vision",
+            "ai.speech",
+            "ai.text",
+            "audio.speak"
+          ],
+          "requirements": {
+            "capabilities": [
+              "camera.capture",
+              "speaker"
+            ],
+            "ai": [
+              "vision.ocr",
+              "text.translate"
+            ]
+          },
+          "added": 1797800588829,
+          "changes": "Clearer message when a language pack is missing."
+        }
+      ]
+    }
+  ]
+}

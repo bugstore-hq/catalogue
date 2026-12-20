@@ -1,0 +1,13 @@
+{
+  "ref": "com.localml.translate-1.1.1",
+  "id": "com.localml.translate",
+  "name": "Translate",
+  "version": "1.1.1",
+  "developer": "LocalML",
+  "key": "MCowBQYDK2VwAyEAF8c239THu9RbL8yaYf+tigAbDqbd7bO6q2LuV2bYxPA=",
+  "category": "Language",
+  "changes": "Clearer message when a language pack is missing.",
+  "submitted": 1797800588263,
+  "status": "accepted",
+  "decided": 1797800588829
+}

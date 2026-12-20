@@ -1,0 +1,13 @@
+{
+  "ref": "com.localml.look-1.1.0",
+  "id": "com.localml.look",
+  "name": "Look",
+  "version": "1.1.0",
+  "developer": "LocalML",
+  "key": "MCowBQYDK2VwAyEAF8c239THu9RbL8yaYf+tigAbDqbd7bO6q2LuV2bYxPA=",
+  "category": "Vision",
+  "changes": "Faster first answer.",
+  "submitted": 1797800588117,
+  "status": "accepted",
+  "decided": 1797800588826
+}

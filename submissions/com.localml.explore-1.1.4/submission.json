@@ -1,0 +1,13 @@
+{
+  "ref": "com.localml.explore-1.1.4",
+  "id": "com.localml.explore",
+  "name": "Explore",
+  "version": "1.1.4",
+  "developer": "LocalML",
+  "key": "MCowBQYDK2VwAyEAF8c239THu9RbL8yaYf+tigAbDqbd7bO6q2LuV2bYxPA=",
+  "category": "Nature",
+  "changes": "Answers in two short sentences, and the first answer after opening is faster.",
+  "submitted": 1797800588408,
+  "status": "accepted",
+  "decided": 1797800588835
+}

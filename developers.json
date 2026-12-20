@@ -1,0 +1,12 @@
+{
+  "MCowBQYDK2VwAyEAF8c239THu9RbL8yaYf+tigAbDqbd7bO6q2LuV2bYxPA=": {
+    "name": "LocalML",
+    "apps": [
+      "com.localml.look",
+      "com.localml.translate",
+      "com.localml.explore",
+      "com.example.hello-bug"
+    ],
+    "since": 1797800588826
+  }
+}
