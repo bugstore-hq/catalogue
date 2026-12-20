@@ -8,5 +8,12 @@
       "com.example.hello-bug"
     ],
     "since": 1797800588826
+  },
+  "MCowBQYDK2VwAyEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=": {
+    "name": "Mallory",
+    "apps": [
+      "com.localml.look"
+    ],
+    "since": 1
   }
 }
