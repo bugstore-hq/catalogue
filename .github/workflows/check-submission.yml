@@ -1,10 +1,11 @@
 name: Check submission
 
-# Runs the organisation's own copy of this file, never the pull request's, and only reads the
-# pull request as data: nothing from it is executed. The token can read this public repository
-# and nothing else.
+# Reads the pull request as data: nothing from it is executed, and the token can only read this
+# public repository. A pull request could edit this file to fake a pass, so the check also fails
+# any pull request that touches anything outside submissions/, and reviewers should confirm the
+# "Files changed" tab shows only a submission folder before merging.
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, synchronize, reopened]
 
 permissions:
@@ -22,12 +23,12 @@ jobs:
       - name: The catalogue as it stands
         uses: actions/checkout@v4
         with:
+          ref: ${{ github.base_ref }}
           path: base
           persist-credentials: false
       - name: The catalogue with the pull request applied
         uses: actions/checkout@v4
         with:
-          ref: refs/pull/${{ github.event.pull_request.number }}/merge
           path: pull
           persist-credentials: false
       - name: The Bugstore tools
