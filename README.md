@@ -8,3 +8,5 @@ The app catalogue for Bug, published by the Bugstore organisation.
 - `org.json` is the organisation's public key. Bug is built with this key and refuses a catalogue signed by any other.
 
 Developers do not publish here directly. They submit a signed package; the organisation reviews it and, if it accepts, publishes it into `repo/` under its own key.
+
+To submit an app, see [SUBMITTING.md](SUBMITTING.md).

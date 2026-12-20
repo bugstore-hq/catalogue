@@ -1,0 +1,46 @@
+name: Check submission
+
+# Runs the organisation's own copy of this file, never the pull request's, and only reads the
+# pull request as data: nothing from it is executed. The token can read this public repository
+# and nothing else.
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: The catalogue as it stands
+        uses: actions/checkout@v4
+        with:
+          path: base
+          persist-credentials: false
+      - name: The catalogue with the pull request applied
+        uses: actions/checkout@v4
+        with:
+          ref: refs/pull/${{ github.event.pull_request.number }}/merge
+          path: pull
+          persist-credentials: false
+      - name: The Bugstore tools
+        uses: actions/checkout@v4
+        with:
+          repository: bugstore-hq/bugos
+          path: tools
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Install the tools
+        working-directory: tools
+        run: npm ci --ignore-scripts
+      - name: Check the submission
+        run: node tools/packages/cli/src/bin.ts store check --store pull --against base
