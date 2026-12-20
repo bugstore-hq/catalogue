@@ -2,7 +2,7 @@
   "format": 1,
   "name": "Bugstore",
   "description": "The app catalogue for Bug.",
-  "updated": 1797802518228,
+  "updated": 1797803349450,
   "apps": [
     {
       "id": "com.localml.explore",
@@ -76,6 +76,28 @@
       "category": "Examples",
       "signer": "MCowBQYDK2VwAyEAF8c239THu9RbL8yaYf+tigAbDqbd7bO6q2LuV2bYxPA=",
       "versions": [
+        {
+          "version": "0.1.2",
+          "sdkVersion": "0.1.0",
+          "file": "packages/com.example.hello-bug-0.1.2.bug",
+          "size": 1713,
+          "sha256": "3e6e3efcf5e759ad5ec4e51271aeadc0c08f4667795cae9c074942fc917520fe",
+          "permissions": [
+            "camera.capture",
+            "ai.vision",
+            "audio.speak"
+          ],
+          "requirements": {
+            "capabilities": [
+              "camera.capture"
+            ],
+            "ai": [
+              "vision.analyze"
+            ]
+          },
+          "added": 1797803349450,
+          "changes": "Submitted from a fork of the catalogue."
+        },
         {
           "version": "0.1.1",
           "sdkVersion": "0.1.0",
