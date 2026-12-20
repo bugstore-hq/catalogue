@@ -1,0 +1,12 @@
+{
+  "ref": "com.example.hello-bug-0.1.1",
+  "id": "com.example.hello-bug",
+  "name": "Hello Bug",
+  "version": "0.1.1",
+  "developer": "You",
+  "key": "MCowBQYDK2VwAyEAF8c239THu9RbL8yaYf+tigAbDqbd7bO6q2LuV2bYxPA=",
+  "category": "Examples",
+  "changes": "First version submitted through a pull request.",
+  "submitted": 1797802132907,
+  "status": "pending"
+}
